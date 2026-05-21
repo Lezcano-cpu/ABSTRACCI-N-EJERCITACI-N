@@ -1,0 +1,15 @@
+from abc import ABC, abstractmethod
+
+class Notificacion(ABC):
+    @abstractmethod
+    def enviar(self):
+        pass
+
+class Email(Notificacion):
+    def enviar(self):
+        return "El correo electrónico ha sido enviado."
+
+class SMS(Notificacion):
+    def enviar(self):
+        return "El mensaje SMS ha sido enviado."
+
